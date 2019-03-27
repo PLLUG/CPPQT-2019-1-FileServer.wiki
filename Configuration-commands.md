@@ -1,4 +1,4 @@
-## This table describes the configuration options you can use from command line or configuration file.
+## This table describes the configuration options you can use from the command line or configuration file.
 
 | Command in configuration file| Command from command line| Description   |
 | ---------------------------- |:------------------------:| -------------:|
