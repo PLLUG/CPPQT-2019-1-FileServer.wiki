@@ -19,7 +19,7 @@ When the client gets access to the server from its own computer, our program wil
 To do this we will use {{mustache}} templates. 
 So because of this, we will be able to start our program from different computers.
 
-About {{mustache}}: 
+**About {{mustache}}: **
 
 Mustache can be used for HTML(in our case), config files, source code - anything.
 It works by expanding tags in a template using values provided in a hash or object.
